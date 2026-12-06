@@ -1,0 +1,4 @@
+/home/lzabry/Repo/lesson_scratchpad/build/CMakeFiles/scratch.dir
+/home/lzabry/Repo/lesson_scratchpad/build/CMakeFiles/echo_server.dir
+/home/lzabry/Repo/lesson_scratchpad/build/CMakeFiles/edit_cache.dir
+/home/lzabry/Repo/lesson_scratchpad/build/CMakeFiles/rebuild_cache.dir

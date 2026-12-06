@@ -1,0 +1,14 @@
+[
+{
+  "directory": "/home/lzabry/Repo/lesson_scratchpad/build",
+  "command": "/nix/store/ifybrwbk9v444cbc1nw2w40l7dfkxpjd-gcc-wrapper-16.2.0/bin/g++  -I/home/lzabry/Repo/lesson_scratchpad/include -std=c++23 -Wall -Wextra -Wpedantic -o CMakeFiles/scratch.dir/src/main.cpp.o -c /home/lzabry/Repo/lesson_scratchpad/src/main.cpp",
+  "file": "/home/lzabry/Repo/lesson_scratchpad/src/main.cpp",
+  "output": "CMakeFiles/scratch.dir/src/main.cpp.o"
+},
+{
+  "directory": "/home/lzabry/Repo/lesson_scratchpad/build",
+  "command": "/nix/store/ifybrwbk9v444cbc1nw2w40l7dfkxpjd-gcc-wrapper-16.2.0/bin/g++  -I/home/lzabry/Repo/lesson_scratchpad/include -std=c++23 -Wall -Wextra -Wpedantic -o CMakeFiles/echo_server.dir/src/echo_server.cpp.o -c /home/lzabry/Repo/lesson_scratchpad/src/echo_server.cpp",
+  "file": "/home/lzabry/Repo/lesson_scratchpad/src/echo_server.cpp",
+  "output": "CMakeFiles/echo_server.dir/src/echo_server.cpp.o"
+}
+]

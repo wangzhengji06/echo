@@ -1,0 +1,1 @@
+/nix/store/ifybrwbk9v444cbc1nw2w40l7dfkxpjd-gcc-wrapper-16.2.0/bin/g++ -Wl,--dependency-file=CMakeFiles/scratch.dir/link.d CMakeFiles/scratch.dir/src/main.cpp.o -o scratch
